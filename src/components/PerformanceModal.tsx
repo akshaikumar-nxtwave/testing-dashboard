@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, User, Calendar, Clock, Phone, Mail, ExternalLink, ChevronLeft, ChevronRight } from 'lucide-react';
+import { X, User, Phone, Mail, ExternalLink } from 'lucide-react';
 import { Candidate } from '../types/candidate';
 
 interface PerformanceModalProps {
@@ -66,7 +66,7 @@ export default function PerformanceModal({ candidate, onClose }: PerformanceModa
     return `${(numScore / 5) * 100}%`;
   };
 
-  const renderSkillSection = (skills: any[], title: string) => (
+  const renderSkillSection = (skills: { name: string; score: string; rating?: string; }[], title: string) => (
     <div className="space-y-4">
       <h4 className="text-lg font-semibold text-gray-900 mb-4">{title}</h4>
       {skills.map((skill, index) => (

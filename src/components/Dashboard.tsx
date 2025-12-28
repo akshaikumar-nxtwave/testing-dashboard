@@ -120,6 +120,12 @@ export default function Dashboard({ candidates, onAddCandidate, onEditCandidate,
     onEditCandidate(candidateData);
     handleBackendEditClose();
   };
+
+  const handleReset = () => {
+    setSearchTerm('');
+    setStatusFilter('all');
+    setDateFilter('');
+  };
   const getStatusBadge = (status: string) => {
     const statusStyles = {
       'Scheduled': 'bg-blue-100 text-blue-800',
@@ -207,6 +213,12 @@ export default function Dashboard({ candidates, onAddCandidate, onEditCandidate,
                   placeholder="Filter by date"
                 />
               </div>
+              <button
+                onClick={handleReset}
+                className="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              >
+                Reset
+              </button>
             </div>
             <button
               onClick={handleAddClick}

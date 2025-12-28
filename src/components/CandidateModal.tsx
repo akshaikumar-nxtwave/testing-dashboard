@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Calendar, Clock, User, Mail, Phone, Link } from 'lucide-react';
+import { X, Calendar, User } from 'lucide-react';
 import { Candidate } from '../types/candidate';
 
 interface CandidateModalProps {
